@@ -1,17 +1,3 @@
-# Struktur Direktori
-
-- [Direktori Akar](#direktori-akar)
-  - [Direktori `public`](#direktori-public)
-  - [Directori `src`](#direktori-src)
-- [Direktori `src`](#direktori-src)
-  - [Direktori `@types`](#direktori-@types)
-  - [Direktori `app`](#direktori-app)
-  - [Direktori `assets`](#direktori-assets)
-  - [Direktori `components`](#direktori-components)
-  - [Direktori `enums`](#direktori-enum)
-  - [Direktori `functions`](#direktori-functions)
-  - [Direktori `models`](#direktori-models)
-
 ## Direktori Akar
 
 ### Direktori `public`
@@ -54,4 +40,4 @@ Direktori tempat menyimpan fungsi-fungsi global yang dapat digunakan oleh kompon
 
 ### Direktori `models`
 
-Direktori tempat menyimpan _file-file_ yang dibutuhkan untuk berinteraksi dengan basis data menggunakan pustaka [Dexie.org](https://dexie.org/)
+Direktori tempat menyimpan _file-file_ yang dibutuhkan untuk berinteraksi dengan basis data menggunakan pustaka [Dexie.org](https://dexie.org/).
